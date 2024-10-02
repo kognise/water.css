@@ -63,3 +63,34 @@ body > footer {
   align-items: center;
   justify-content: space-between;
 }
+
+/* toggle dark  theme */
+#theme-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+}
+
+#theme-toggle {
+  width: 50px;
+  height: 50px;
+  padding: 0;
+  background-color: #dddbdb;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 2px 5px #0003;
+  color: #000;
+}
+
+#theme-toggle:hover {
+  color: #fff;
+}
+
+#themeIcon {
+  height: 25px;
+  width: 25px;
+  display: block;
+  margin: 0 auto;
+}
