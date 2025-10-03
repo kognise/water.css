@@ -48,7 +48,7 @@
     "eslint-plugin-prefer-arrow": "^1.2.1",
     "eslint-plugin-promise": "^4.2.1",
     "eslint-plugin-standard": "^4.0.1",
-    "gulp": "^4.0.0",
+    "gulp": "^5.0.1",
     "gulp-babel": "^8.0.0",
     "gulp-bytediff": "^1.0.0",
     "gulp-filter": "^5.1.0",
