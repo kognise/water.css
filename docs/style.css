@@ -63,15 +63,13 @@ body > footer {
   align-items: center;
   justify-content: space-between;
 }
+
 /* styled navbar  */
 header {
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   width: 100%;
   padding: 1rem 0;
-  
-  
   top: 0;
-  
   margin-bottom: 2rem;
 }
 
@@ -91,7 +89,7 @@ nav ul li {
 
 nav ul li a {
   text-decoration: none;
-  color: #ffffff;
+  color: #fff;
   font-weight: 600;
   font-size: 1.1rem;
   padding: 0.75rem 1.5rem;
@@ -108,14 +106,14 @@ nav ul li a::after {
   left: 50%;
   width: 0;
   height: 2px;
-  background: #ffffff;
+  background: #fff;
   transition: all 0.3s ease;
   transform: translateX(-50%);
 }
 
 nav ul li a:hover {
   text-decoration: none;
-  color: #ffffff;
+  color: #fff;
   background: rgba(255, 255, 255, 0.2);
   transform: translateY(-2px);
 }
@@ -123,4 +121,3 @@ nav ul li a:hover {
 nav ul li a:hover::after {
   width: 80%;
 }
-
