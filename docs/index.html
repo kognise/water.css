@@ -23,9 +23,10 @@
     <meta name="theme-color" content="#ffffff" />
 
     <!-- Startup styles of water.css, so styles don't have to wait until JS is loaded -->
-    <link rel="preload" as="style" href="./water.css/dark.min.css" />
-    <link rel="preload" as="style" href="./water.css/light.min.css" />
-    <link rel="stylesheet" id="js-startup-stylesheet" href="./water.css/water.min.css" />
+     <!-- fixed stylesheet link -->
+    <link rel="preload" as="style" href="https://cdn.jsdelivr.net/npm/water.css@2/out/dark.min.css" />
+    <link rel="preload" as="style" href="https://cdn.jsdelivr.net/npm/water.css@2/out/light.min.css" />
+    <link rel="stylesheet" id="js-startup-stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.min.css" />
 
     <!-- Dynamic version of water.css, overwrites startup styles. JavaScript sets & updates href -->
     <link rel="stylesheet" id="js-stylesheet" />
@@ -74,6 +75,17 @@
   </head>
 
   <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#install">Installation</a></li>
+          <li><a href="#demos">Demos</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div id="home">
     <h1>Water.css</h1>
 
     <p>
@@ -84,7 +96,7 @@
       Now you can write your simple static site with nice semantic html, and Water.css will manage
       the styling for you.
     </p>
-
+    
     <div class="row">
       <div>
         <a href="#installation"><b>Get it already!</b></a>
@@ -107,7 +119,8 @@
         />
       </a>
     </div>
-
+    </div>
+    <div id="install">
     <h2>Installation</h2>
     <div id="installation">
       <header class="row">
@@ -193,7 +206,8 @@
         Waterize
       </a>
     </strong>
-
+  </div>
+  <div id="demos">
     <h2 id="demo">Element demos</h2>
     <p>This is supposed to be a demo page so we need more elements!</p>
 
@@ -354,7 +368,7 @@
     <h4>Heading 4</h4>
     <h5>Heading 5</h5>
     <h6>Heading 6</h6>
-
+  </div>
     <footer>
       <a href="#">Back to top ⬆</a>
     </footer>

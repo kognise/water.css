@@ -1,6 +1,6 @@
 'use strict'
 
-const localBase = './water.css/'
+const localBase = 'https://cdn.jsdelivr.net/npm/water.css@2/out/'
 
 const fileSizes = {
   dark: 2.57,
