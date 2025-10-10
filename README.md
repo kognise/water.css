@@ -27,7 +27,7 @@
 
 I commonly make quick demo pages or websites with simple content. For these, I don't want to spend time styling them but don't like the ugliness of the default styles.
 
-Water.css is a CSS framework that doesn't require any classes. You just include it in your `<head>` and forget about it, while it silently makes everything nicer.
+Water.css is a CSS framework that doesn't require any classes. You just include it in your `<head>` file and forget about it, while it silently makes everything nicer.
 
 ## Who?
 
@@ -38,6 +38,7 @@ Although it originally wasn't built for more complex websites, many developers h
 ## How?
 
 Just stick this in your `<head>`:
+
 
 ### 🌙/☀ Automatic Theme:
 
