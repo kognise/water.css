@@ -2,6 +2,19 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Center align the main title */
+body > h1:first-of-type {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* Center align the main description paragraph */
+body > p:first-of-type {
+  text-align: center;
+  font-size: 1.1em;
+  margin-bottom: 1.5rem;
+}
+
 #product-hunt {
   margin-top: 1rem;
 }
@@ -62,4 +75,43 @@ body > footer {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
+}
+
+/* Improve the main content area */
+body {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* Better spacing for the main action row */
+body > .row:first-of-type {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  background: var(--background-alt);
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* Improve installation section styling */
+#installation {
+  background: var(--background-alt);
+  padding: 2rem;
+  border-radius: 8px;
+  margin: 2rem 0;
+}
+
+/* Better button styling for copy button */
+#copy-button {
+  background: var(--links);
+  color: var(--background);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+#copy-button:hover {
+  background: var(--button-hover);
 }
