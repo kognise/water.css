@@ -33,6 +33,7 @@ select {
   border: none;
   border-radius: 6px;
   outline: none;
+  transition: box-shadow 0.2s ease;
 }
 
 button,
@@ -42,6 +43,7 @@ input[type='button'] {
   background-color: var(--button-base);
   padding-right: 30px;
   padding-left: 30px;
+  transition: background-color 0.2s ease, transform 0.1s ease;
 }
 
 button:hover,
@@ -104,6 +106,7 @@ textarea:not([rows]) {
 select {
   background: var(--background) var(--select-arrow) calc(100% - 12px) 50% / 12px no-repeat;
   padding-right: 35px;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 select::-ms-expand {
@@ -116,11 +119,18 @@ select[multiple] {
   overflow-y: auto;
 }
 
-input:focus,
-select:focus,
-button:focus,
-textarea:focus {
+input:focus-visible,
+select:focus-visible,
+button:focus-visible,
+textarea:focus-visible {
   box-shadow: 0 0 0 2px var(--focus);
+}
+
+input:focus:not(:focus-visible),
+select:focus:not(:focus-visible),
+button:focus:not(:focus-visible),
+textarea:focus:not(:focus-visible) {
+  box-shadow: none;
 }
 
 input[type='checkbox']:active,
@@ -138,7 +148,8 @@ select:disabled,
 button:disabled,
 textarea:disabled {
   cursor: not-allowed;
-  opacity: 0.5;
+  opacity: 0.6;
+  filter: grayscale(0.5);
 }
 
 ::placeholder {
