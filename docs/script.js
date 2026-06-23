@@ -86,3 +86,13 @@ document.getElementById('dialog-trigger').addEventListener('click', () => {
 document.getElementById('dialog').addEventListener('close', (event) => {
   document.getElementById('dialog-result').innerText = `Your answer: ${event.target.returnValue}`
 })
+
+const backToTop = document.querySelector('footer a')
+
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 150) {
+    backToTop.classList.add('visible')
+  } else {
+    backToTop.classList.remove('visible')
+  }
+})
