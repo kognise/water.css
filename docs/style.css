@@ -63,3 +63,21 @@ body > footer {
   align-items: center;
   justify-content: space-between;
 }
+
+footer a {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+footer a.visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
